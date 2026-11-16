@@ -1,0 +1,11 @@
+Fruit images downloaded locally from Unsplash (free under the Unsplash License).
+
+Peach — https://unsplash.com/photos/ripe-peach-fruit-rqABly7c9j0
+Lemon — https://unsplash.com/photos/yellow-lemon-on-white-background-Igger6QE934
+Pomegranate — https://unsplash.com/photos/fruit-and-vegetables-on-white-background-1615485925600
+Strawberry — https://unsplash.com/es/fotos/un-primer-plano-de-un-grupo-de-fresas-jujiVfwFt1A
+Melon — https://unsplash.com/photos/cantaloupe-fruit-H6NPHHWRZPw
+Guava — https://unsplash.com/photos/two-guava-fruits-with-white-background-vUlr2F01z-o
+Cherry — https://unsplash.com/photos/cherry-fruit-closeup-photography-3HhXWJzG5Ko
+Blackberry — https://unsplash.com/photos/a-single-blackberry-on-a-white-background-EddIxL9DmZA
+Dragon Fruit — https://unsplash.com/fr/photos/un-fruit-du-dragon-coupe-en-deux-sur-fond-blanc-IbRkYrIgrWo
